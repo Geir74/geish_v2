@@ -12,8 +12,8 @@
 
 ## 3. Verifisering (Geir)
 
-- [ ] 3.1 Bekreft i Supabase-dashbordet at Magic Link-malen inneholder `{{ .Token }}`.
-- [ ] 3.2 Logg inn med kode fra en jobb-PC der lenken blir brukt opp.
+- [x] 3.1 Magic Link-malen inneholder `{{ .Token }}` — bekreftet indirekte: Geir logget inn med kode i august 2026 (`07b45e6` ble skrevet etter at koden faktisk kom på 8 siffer). Ikke re-verifisert via Management API 2026-12-02: access-token ga 401.
+- [x] 3.2 Innlogging med kode testet live av Geir, august 2026.
 
 ## 4. Småfeil funnet under retrofit
 
